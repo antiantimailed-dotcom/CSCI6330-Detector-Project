@@ -55,7 +55,7 @@ def check_row_order(ml_csv, labelled_csv, pm_if_hour_below=8):
         return None
     if len(ml) != len(lab):
         print("Row counts differ, so positional alignment is NOT guaranteed.")
-        print("Stop here and tell Claude the two counts; a key-based merge is needed.")
+        print("Stop here: the two counts differ, so a key-based merge is needed.")
         return None
 
     # --- step 1: row-for-row alignment on shared columns
